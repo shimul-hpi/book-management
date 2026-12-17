@@ -1,0 +1,6 @@
+fastapi
+mysql
+pymysql
+pydantic
+sqlalchemy
+uvicorn
